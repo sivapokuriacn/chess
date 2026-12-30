@@ -4,7 +4,7 @@ A voice-guided chess trainer: drag-and-drop board, an 8-session starter course, 
 lessons, and a coach that plays against Stockfish and points out unprotected pieces, missed
 mates and missed wins.
 
-- **Website:** `https://<your-github-username>.github.io/chess/`
+- **Website:** https://sivapokuriacn.github.io/chess/
 - **Backend:** FastAPI + Stockfish in Docker on Google Cloud Run
 - **Frontend:** React (Vite), `react-chessboard`, `chess.js`, browser speech APIs
 
