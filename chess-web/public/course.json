@@ -1,0 +1,652 @@
+[
+  {
+    "id": "s1",
+    "title": "Session 1: Learn the board",
+    "minutes": 15,
+    "about": "Files, ranks, square names, and where the pieces start.",
+    "steps": [
+      {
+        "type": "say",
+        "text": "Welcome to your first chess session. I will talk you through each step, and you can use the Back, Repeat and Continue buttons at any time. Chess is played on a square board with sixty four squares, eight by eight, in light and dark colors. Set the board so each player has a light square in the bottom right corner.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+      },
+      {
+        "type": "say",
+        "text": "The eight columns are called files. They are lettered a to h, from left to right, from White's side. The highlighted column is the d file.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "highlight": [
+          "file:d"
+        ]
+      },
+      {
+        "type": "say",
+        "text": "The eight rows are called ranks. They are numbered one to eight, starting from White's side. The highlighted row is the fourth rank.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "highlight": [
+          "rank:4"
+        ]
+      },
+      {
+        "type": "say",
+        "text": "Every square has a name: its file letter, then its rank number. The highlighted square is e 4, the e file on the fourth rank. The bottom left square, from White's side, is a 1.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "highlight": [
+          "e4",
+          "a1"
+        ]
+      },
+      {
+        "type": "quiz",
+        "q": "What is the bottom left square called, from White's side?",
+        "options": [
+          "a1",
+          "a8",
+          "h1",
+          "h8"
+        ],
+        "answer": 0,
+        "explain": "The file is a, and the rank is one."
+      },
+      {
+        "type": "do",
+        "lesson": "squares"
+      },
+      {
+        "type": "say",
+        "text": "Each side starts with sixteen pieces: eight pawns, two rooks, two knights, two bishops, one queen and one king. Notice the queen always starts on her own color. The white queen is on the light square d 1, and the black queen is on the dark square d 8.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "highlight": [
+          "d1",
+          "d8"
+        ]
+      },
+      {
+        "type": "quiz",
+        "q": "Which piece stands on d 1 at the start of the game?",
+        "options": [
+          "Queen",
+          "King",
+          "Bishop",
+          "Rook"
+        ],
+        "answer": 0,
+        "explain": "The queen starts on her own color, next to the king on e 1."
+      },
+      {
+        "type": "say",
+        "text": "The goal of chess is to checkmate the enemy king. You do not capture the king; you trap it so it cannot escape. In the next session you will learn how every piece moves.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+      }
+    ]
+  },
+  {
+    "id": "s2",
+    "title": "Session 2: How the pieces move",
+    "minutes": 20,
+    "about": "Pawn, knight, bishop, rook, queen and king, with practice for each.",
+    "steps": [
+      {
+        "type": "say",
+        "text": "Now let's learn how each piece moves. For each piece, I will show you the squares it can reach, and then you will move it yourself. We start with the pawn. A pawn moves straight forward one square. From its starting row it may move two squares. The highlighted squares are where this pawn can go.",
+        "fen": "4k3/8/8/8/8/8/4P3/K7 w - - 0 1",
+        "highlight": [
+          "e2",
+          "moves:e2"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "pawn-moves"
+      },
+      {
+        "type": "say",
+        "text": "Pawns capture differently from how they move. They capture one square diagonally forward. Try it.",
+        "fen": "4k3/8/8/3p4/4P3/8/8/4K3 w - - 0 1",
+        "highlight": [
+          "e4",
+          "d5"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "pawn-capture"
+      },
+      {
+        "type": "say",
+        "text": "The knight jumps in an L shape: two squares one way and one square sideways. It is the only piece that can jump over other pieces. These are the squares this knight can reach.",
+        "fen": "4k3/8/8/8/3N4/8/8/K7 w - - 0 1",
+        "highlight": [
+          "d4",
+          "moves:d4"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "knight-moves"
+      },
+      {
+        "type": "say",
+        "text": "The bishop slides any distance along diagonals. A bishop never leaves the color of square it starts on.",
+        "fen": "4k3/8/8/8/3B4/8/8/K7 w - - 0 1",
+        "highlight": [
+          "d4",
+          "moves:d4"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "bishop-moves"
+      },
+      {
+        "type": "say",
+        "text": "The rook slides any distance in straight lines: up, down, left or right.",
+        "fen": "4k3/8/8/8/3R4/8/8/K7 w - - 0 1",
+        "highlight": [
+          "d4",
+          "moves:d4"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "rook-moves"
+      },
+      {
+        "type": "say",
+        "text": "The queen is the strongest piece. She moves like a rook and a bishop combined.",
+        "fen": "4k3/8/8/8/3Q4/8/8/K7 w - - 0 1",
+        "highlight": [
+          "d4",
+          "moves:d4"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "queen-moves"
+      },
+      {
+        "type": "say",
+        "text": "The king moves one square in any direction. He is the most important piece, but he is slow. He can never move into danger.",
+        "fen": "4k3/8/8/8/3K4/8/8/8 w - - 0 1",
+        "highlight": [
+          "d4",
+          "moves:d4"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "king-moves"
+      },
+      {
+        "type": "quiz",
+        "q": "Which piece can jump over other pieces?",
+        "options": [
+          "Bishop",
+          "Rook",
+          "Knight",
+          "Queen"
+        ],
+        "answer": 2,
+        "explain": "Only the knight can jump."
+      },
+      {
+        "type": "quiz",
+        "q": "A bishop starts on a dark square. Can it ever reach a light square?",
+        "options": [
+          "Yes, after two moves",
+          "Never",
+          "Only when it captures",
+          "Only on the first move"
+        ],
+        "answer": 1,
+        "explain": "A bishop stays on the same color of square for the whole game."
+      }
+    ]
+  },
+  {
+    "id": "s3",
+    "title": "Session 3: Capturing and piece values",
+    "minutes": 15,
+    "about": "Taking pieces, protected pieces, and what each piece is worth.",
+    "steps": [
+      {
+        "type": "say",
+        "text": "To capture, move your piece onto a square occupied by an enemy piece. The enemy piece is removed. Before you capture, ask one question: is that piece protected? If it is, the enemy can capture back.",
+        "fen": "4k3/8/8/5p2/3N4/8/8/K7 w - - 0 1",
+        "highlight": [
+          "d4",
+          "f5"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "free-piece"
+      },
+      {
+        "type": "say",
+        "text": "Players count material in points. A pawn is worth one. A knight and a bishop are worth three each. A rook is worth five. The queen is worth nine. The king cannot be traded. Try to win more points than you give up.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+      },
+      {
+        "type": "quiz",
+        "q": "How many points is a rook worth?",
+        "options": [
+          "Three",
+          "Five",
+          "Nine",
+          "One"
+        ],
+        "answer": 1,
+        "explain": "A rook is worth five points."
+      },
+      {
+        "type": "quiz",
+        "q": "Is it a good idea to give your rook for an enemy knight?",
+        "options": [
+          "Yes, knights are strong",
+          "No, you lose about two points",
+          "It makes no difference",
+          "Yes, it is an even trade"
+        ],
+        "answer": 1,
+        "explain": "A rook is worth five and a knight is worth three, so you lose about two points."
+      },
+      {
+        "type": "say",
+        "text": "Now a harder capture. Black has left the queen undefended. Always scan the board for pieces that nothing protects.",
+        "fen": "4k3/8/8/3q4/8/8/8/3RK3 w - - 0 1",
+        "highlight": [
+          "d5"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "win-queen"
+      }
+    ]
+  },
+  {
+    "id": "s4",
+    "title": "Session 4: Check, checkmate and stalemate",
+    "minutes": 20,
+    "about": "The three ways out of check, and basic checkmate patterns.",
+    "steps": [
+      {
+        "type": "say",
+        "text": "Check means a king is under attack. Here the rook is about to give check along the eighth row.",
+        "fen": "4k3/8/8/8/8/8/8/R3K3 w - - 0 1",
+        "highlight": [
+          "e8"
+        ],
+        "arrows": [
+          [
+            "a1",
+            "a8"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "give-check"
+      },
+      {
+        "type": "say",
+        "text": "When your king is in check, you must fix it immediately. There are exactly three ways: move the king, capture the attacker, or block the attack. Let's practice all three.",
+        "fen": "4r2k/8/8/8/8/8/8/4K3 w - - 0 1",
+        "highlight": [
+          "e1",
+          "e8"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "escape-run"
+      },
+      {
+        "type": "do",
+        "lesson": "escape-capture"
+      },
+      {
+        "type": "do",
+        "lesson": "escape-block"
+      },
+      {
+        "type": "quiz",
+        "q": "Which of these is NOT a way to get out of check?",
+        "options": [
+          "Move the king",
+          "Capture the attacking piece",
+          "Block the attack",
+          "Ignore it and move another piece"
+        ],
+        "answer": 3,
+        "explain": "You must always deal with the check right away."
+      },
+      {
+        "type": "say",
+        "text": "Checkmate means the king is in check and has no way out. The game ends, and the player giving checkmate wins. Here the black king is trapped by its own pawns.",
+        "fen": "3R2k1/5ppp/8/8/8/8/5PPP/6K1 b - - 1 1",
+        "highlight": [
+          "g8"
+        ],
+        "arrows": [
+          [
+            "d8",
+            "g8"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "queen-mate"
+      },
+      {
+        "type": "do",
+        "lesson": "back-rank"
+      },
+      {
+        "type": "do",
+        "lesson": "ladder-mate"
+      },
+      {
+        "type": "say",
+        "text": "One more rule: stalemate. If the player to move has no legal move but is not in check, the game is a draw. Here Black has no legal move, but the king is not attacked.",
+        "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+        "highlight": [
+          "h8"
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "stalemate-trap"
+      },
+      {
+        "type": "quiz",
+        "q": "What is the result of a stalemate?",
+        "options": [
+          "A win for the player who caused it",
+          "A draw",
+          "A win for the stalemated player",
+          "The game continues"
+        ],
+        "answer": 1,
+        "explain": "A stalemate is a draw. Be careful when you are winning."
+      }
+    ]
+  },
+  {
+    "id": "s5",
+    "title": "Session 5: Special moves",
+    "minutes": 15,
+    "about": "Castling, en passant and pawn promotion.",
+    "steps": [
+      {
+        "type": "say",
+        "text": "Castling is a special move that protects your king and activates a rook. The king moves two squares toward the rook, and the rook jumps to the other side of the king. You can castle only if neither piece has moved, the squares between them are empty, and the king is not in check or passing through check.",
+        "fen": "4k3/8/8/8/8/8/8/4K2R w K - 0 1",
+        "highlight": [
+          "e1",
+          "h1"
+        ],
+        "arrows": [
+          [
+            "e1",
+            "g1"
+          ],
+          [
+            "h1",
+            "f1"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "castle-kingside"
+      },
+      {
+        "type": "do",
+        "lesson": "castle-queenside"
+      },
+      {
+        "type": "say",
+        "text": "En passant is a special pawn capture. If an enemy pawn moves two squares and lands right beside your pawn, you may capture it as if it had moved only one square. You must do it immediately, or you lose the chance.",
+        "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+        "highlight": [
+          "d5",
+          "e5",
+          "d6"
+        ],
+        "arrows": [
+          [
+            "e5",
+            "d6"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "en-passant"
+      },
+      {
+        "type": "say",
+        "text": "When a pawn reaches the far end of the board, it must become another piece. Almost always you choose a queen.",
+        "fen": "4k3/P7/8/8/8/8/8/4K3 w - - 0 1",
+        "highlight": [
+          "a7",
+          "a8"
+        ],
+        "arrows": [
+          [
+            "a7",
+            "a8"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "promotion"
+      },
+      {
+        "type": "quiz",
+        "q": "A pawn that reaches the last row usually becomes a...",
+        "options": [
+          "King",
+          "Queen",
+          "Pawn again",
+          "Bishop"
+        ],
+        "answer": 1,
+        "explain": "A queen is the strongest piece, so players almost always choose it."
+      }
+    ]
+  },
+  {
+    "id": "s6",
+    "title": "Session 6: Opening principles",
+    "minutes": 15,
+    "about": "Control the center, develop your pieces, castle, then play your first moves.",
+    "steps": [
+      {
+        "type": "say",
+        "text": "The opening is the first ten moves or so. Three ideas guide it. First, control the center. Second, develop your knights and bishops. Third, castle early to protect your king.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+        "highlight": [
+          "d4",
+          "e4",
+          "d5",
+          "e5"
+        ],
+        "arrows": [
+          [
+            "e2",
+            "e4"
+          ],
+          [
+            "g1",
+            "f3"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "open-center"
+      },
+      {
+        "type": "do",
+        "lesson": "develop-knight"
+      },
+      {
+        "type": "do",
+        "lesson": "castle-early"
+      },
+      {
+        "type": "quiz",
+        "q": "Which of these is NOT a good opening idea?",
+        "options": [
+          "Control the center",
+          "Develop your knights and bishops",
+          "Castle early",
+          "Move your queen out early"
+        ],
+        "answer": 3,
+        "explain": "An early queen can be chased around by smaller pieces, and you lose time."
+      },
+      {
+        "type": "play",
+        "text": "Now play the first moves of a real game against a gentle opponent. Follow the three ideas: control the center, develop your pieces, and castle. I will speak up only when something important happens. Make eight moves.",
+        "level": 1,
+        "moves": 8
+      }
+    ]
+  },
+  {
+    "id": "s7",
+    "title": "Session 7: Basic tactics",
+    "minutes": 20,
+    "about": "Forks, pins, skewers, and spotting unprotected pieces.",
+    "steps": [
+      {
+        "type": "say",
+        "text": "Tactics are short combinations that win material. The first is the fork: one piece attacks two or more enemy pieces at once. Knights are especially good at it.",
+        "fen": "r3k3/8/8/3N4/8/8/8/4K3 w - - 0 1",
+        "highlight": [
+          "c7",
+          "e8",
+          "a8"
+        ],
+        "arrows": [
+          [
+            "d5",
+            "c7"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "knight-fork"
+      },
+      {
+        "type": "say",
+        "text": "A pin freezes a piece because moving it would expose something more valuable behind it. Here a bishop pins a knight to the king, so the knight cannot legally move.",
+        "fen": "4k3/3n4/8/8/8/8/8/4KB2 w - - 0 1",
+        "highlight": [
+          "d7",
+          "e8"
+        ],
+        "arrows": [
+          [
+            "f1",
+            "b5"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "pin"
+      },
+      {
+        "type": "say",
+        "text": "A skewer is the reverse of a pin. You attack a valuable piece that must move, which exposes a piece behind it.",
+        "fen": "8/8/8/8/4k2q/8/8/RK6 w - - 0 1",
+        "highlight": [
+          "e4",
+          "h4"
+        ],
+        "arrows": [
+          [
+            "a1",
+            "a4"
+          ]
+        ]
+      },
+      {
+        "type": "do",
+        "lesson": "skewer"
+      },
+      {
+        "type": "say",
+        "text": "Now two famous checkmates that beginners fall for. Learn them so you can play them, and so you can avoid them yourself.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+      },
+      {
+        "type": "do",
+        "lesson": "scholars-mate"
+      },
+      {
+        "type": "do",
+        "lesson": "smothered-mate"
+      },
+      {
+        "type": "quiz",
+        "q": "A single piece attacking two enemy pieces at once is called a...",
+        "options": [
+          "Pin",
+          "Fork",
+          "Skewer",
+          "Trade"
+        ],
+        "answer": 1,
+        "explain": "That is a fork."
+      },
+      {
+        "type": "say",
+        "text": "Before every move, ask three questions. What is attacked? What is protected? What does my opponent threaten? These habits win more games than any trick.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+      }
+    ]
+  },
+  {
+    "id": "s8",
+    "title": "Session 8: Your first full games",
+    "minutes": 25,
+    "about": "Two guided games against Stockfish, with the coach helping.",
+    "steps": [
+      {
+        "type": "say",
+        "text": "You are ready to play. In these two games, the coach will watch for unprotected pieces, missed checkmates and missed wins. Use the Hint button, or ask me what your options are, whenever you are stuck.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+      },
+      {
+        "type": "play",
+        "text": "Game one. Play fifteen moves against a gentle opponent. Remember: control the center, develop your pieces, castle, and check what is attacked before every move.",
+        "level": 2,
+        "moves": 15
+      },
+      {
+        "type": "say",
+        "text": "Well done. Look at the review under the board to see which of your moves were good, and which cost you material. Click Explain my last move if any notation confuses you.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+      },
+      {
+        "type": "play",
+        "text": "Game two. This opponent is a little stronger. Fifteen moves again.",
+        "level": 3,
+        "moves": 15
+      },
+      {
+        "type": "say",
+        "text": "Congratulations. You have finished the starter course. Keep playing, use the lessons to review anything unclear, and try the practice puzzles when they are added. Enjoy the game.",
+        "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+      }
+    ]
+  }
+]

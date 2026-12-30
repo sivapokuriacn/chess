@@ -1,0 +1,258 @@
+[
+  {
+    "id": "squares", "stage": "1. The board and pieces", "title": "Naming squares",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "goal": "move", "targets": ["e2e4"],
+    "intro": "Every square has a name: a letter for its column and a number for its row. White starts on rows one and two. Move the pawn in front of your king to e 4.",
+    "hint": "Your king starts on e 1, so the pawn in front of it is on e 2. Drag it forward two squares.",
+    "success": "That is e 4. Column e, row four. You can now name any square."
+  },
+  {
+    "id": "pawn-moves", "stage": "1. The board and pieces", "title": "How the pawn moves",
+    "fen": "4k3/8/8/8/8/8/4P3/K7 w - - 0 1",
+    "goal": "from", "from": "e2",
+    "intro": "Pawns move straight forward, one square at a time. On their first move they may go two squares. Move the pawn.",
+    "hint": "Drag the pawn on e 2 forward.",
+    "success": "Good. Pawns never move backward, and they never capture straight ahead."
+  },
+  {
+    "id": "pawn-capture", "stage": "1. The board and pieces", "title": "How the pawn captures",
+    "fen": "4k3/8/8/3p4/4P3/8/8/4K3 w - - 0 1",
+    "goal": "move", "targets": ["e4d5"],
+    "intro": "Pawns move forward but capture diagonally. Your pawn on e 4 can take the black pawn.",
+    "hint": "Drag the pawn from e 4 diagonally onto d 5.",
+    "success": "Captured. A pawn captures one square diagonally forward."
+  },
+  {
+    "id": "knight-moves", "stage": "1. The board and pieces", "title": "How the knight moves",
+    "fen": "4k3/8/8/8/3N4/8/8/K7 w - - 0 1",
+    "goal": "from", "from": "d4",
+    "intro": "The knight jumps in an L shape: two squares one way and one square sideways. It is the only piece that can jump over others. Move the knight.",
+    "hint": "Try two squares up and one to the side.",
+    "success": "Nice jump. The knight always lands on a square of the opposite color."
+  },
+  {
+    "id": "bishop-moves", "stage": "1. The board and pieces", "title": "How the bishop moves",
+    "fen": "4k3/8/8/8/3B4/8/8/K7 w - - 0 1",
+    "goal": "from", "from": "d4",
+    "intro": "The bishop slides any distance along diagonals. Move the bishop.",
+    "hint": "Drag the bishop diagonally.",
+    "success": "Good. A bishop stays on one color of squares for the whole game."
+  },
+  {
+    "id": "rook-moves", "stage": "1. The board and pieces", "title": "How the rook moves",
+    "fen": "4k3/8/8/8/3R4/8/8/K7 w - - 0 1",
+    "goal": "from", "from": "d4",
+    "intro": "The rook slides any distance in a straight line: up, down, left or right. Move the rook.",
+    "hint": "Drag the rook along its column or its row.",
+    "success": "Good. Rooks are strongest on open lines."
+  },
+  {
+    "id": "queen-moves", "stage": "1. The board and pieces", "title": "How the queen moves",
+    "fen": "4k3/8/8/8/3Q4/8/8/K7 w - - 0 1",
+    "goal": "from", "from": "d4",
+    "intro": "The queen is the strongest piece. She moves like a rook and a bishop combined. Move the queen.",
+    "hint": "Any straight line or diagonal works.",
+    "success": "Good. The queen covers more squares than any other piece."
+  },
+  {
+    "id": "king-moves", "stage": "1. The board and pieces", "title": "How the king moves",
+    "fen": "4k3/8/8/8/3K4/8/8/8 w - - 0 1",
+    "goal": "from", "from": "d4",
+    "intro": "The king moves one square in any direction. He is the piece you must protect. Move the king.",
+    "hint": "Move one square in any direction.",
+    "success": "Good. The king can never move next to the enemy king, and never into danger."
+  },
+  {
+    "id": "free-piece", "stage": "1. The board and pieces", "title": "Capture a free piece",
+    "fen": "4k3/8/8/5p2/3N4/8/8/K7 w - - 0 1",
+    "goal": "move", "targets": ["d4f5"],
+    "intro": "Your knight attacks a black pawn that nothing protects. Take it.",
+    "hint": "From d 4 the knight jumps to f 5.",
+    "success": "A free pawn. Always check whether a piece is protected before you capture it."
+  },
+  {
+    "id": "piece-values", "stage": "1. The board and pieces", "title": "What the pieces are worth",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "goal": "info",
+    "intro": "Players count material in points. A pawn is worth one. A knight and a bishop are worth about three each. A rook is worth five. The queen is worth nine. The king cannot be traded, so he is priceless. Trade a smaller piece for a bigger one, and avoid the opposite."
+  },
+
+  {
+    "id": "give-check", "stage": "2. Check and checkmate", "title": "Give check",
+    "fen": "4k3/8/8/8/8/8/8/R3K3 w - - 0 1",
+    "goal": "check",
+    "intro": "Check means the king is attacked. Move your rook so it attacks the black king.",
+    "hint": "Slide the rook up to the same row as the black king, with nothing between them.",
+    "success": "Check. The opponent must now deal with it immediately."
+  },
+  {
+    "id": "escape-run", "stage": "2. Check and checkmate", "title": "Escape check by moving",
+    "fen": "4r2k/8/8/8/8/8/8/4K3 w - - 0 1",
+    "goal": "any",
+    "intro": "Your king is in check from the black rook. When you are in check, you must fix it right away. Move the king out of the rook's line.",
+    "hint": "Step the king left or right, off the e column.",
+    "success": "Safe. Moving the king is the first of three ways to escape check."
+  },
+  {
+    "id": "escape-capture", "stage": "2. Check and checkmate", "title": "Escape check by capturing",
+    "fen": "4k3/8/8/8/8/8/4r3/4K3 w - - 0 1",
+    "goal": "move", "targets": ["e1e2"],
+    "intro": "A black rook next to your king gives check, and nothing protects it. Capture the checking piece.",
+    "hint": "The king can take the rook on e 2.",
+    "success": "Captured. The second way to escape check is to take the attacker."
+  },
+  {
+    "id": "escape-block", "stage": "2. Check and checkmate", "title": "Escape check by blocking",
+    "fen": "6k1/8/8/8/B7/8/3PPP2/r3K3 w - - 0 1",
+    "goal": "move", "targets": ["a4d1"],
+    "intro": "The black rook on a 1 gives check along the bottom row. Your king has no safe square. Put your bishop between the rook and the king.",
+    "hint": "Slide the bishop down the diagonal to d 1.",
+    "success": "Blocked. The third way to escape check is to put a piece in the way."
+  },
+  {
+    "id": "queen-mate", "stage": "2. Check and checkmate", "title": "Queen and king checkmate",
+    "fen": "k7/2K5/8/8/8/8/8/1Q6 w - - 0 1",
+    "goal": "mate",
+    "intro": "Checkmate means the king is in check and has no escape. The game ends and you win. The black king is boxed in the corner. Find a move that gives checkmate.",
+    "hint": "Check the king so that every square next to it is covered. Your king already guards some of them.",
+    "success": "Checkmate. Your king and queen worked together."
+  },
+  {
+    "id": "back-rank", "stage": "2. Check and checkmate", "title": "Back-rank mate",
+    "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+    "goal": "mate", "targets": ["d1d8"],
+    "intro": "The black king is trapped behind its own pawns. Find the checkmate in one.",
+    "hint": "Look at the open d column for your rook. Where can it give check on the last row?",
+    "success": "Back-rank mate. The king's own pawns blocked its escape."
+  },
+  {
+    "id": "ladder-mate", "stage": "2. Check and checkmate", "title": "Ladder mate with two rooks",
+    "fen": "7k/R7/8/8/8/8/8/1R4K1 w - - 0 1",
+    "goal": "mate",
+    "intro": "Two rooks can checkmate by working like a ladder. One rook already guards the seventh row. Find the mate.",
+    "hint": "Put the other rook on the eighth row, the king's last row.",
+    "success": "Ladder mate. One rook cuts off a row while the other gives check."
+  },
+  {
+    "id": "scholars-mate", "stage": "2. Check and checkmate", "title": "Scholar's mate",
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+    "goal": "mate",
+    "intro": "Black has ignored the weak f 7 square. Your queen and your bishop both aim at it. Find checkmate in one.",
+    "hint": "Your queen can capture on f 7, and your bishop on c 4 protects it.",
+    "success": "Scholar's mate. Beginners fall for this, so protect your own f 7 or f 2 pawn."
+  },
+  {
+    "id": "smothered-mate", "stage": "2. Check and checkmate", "title": "Smothered mate",
+    "fen": "6rk/6pp/8/6N1/8/8/8/6K1 w - - 0 1",
+    "goal": "mate",
+    "intro": "The black king is surrounded by its own pieces. A knight can give check where nothing can take it. Find the mate.",
+    "hint": "Jump the knight to f 7. It attacks the king on h 8.",
+    "success": "Smothered mate. Only a knight can check without being blocked."
+  },
+  {
+    "id": "stalemate-trap", "stage": "2. Check and checkmate", "title": "Mate, not stalemate",
+    "fen": "7k/5K2/8/6Q1/8/8/8/8 w - - 0 1",
+    "goal": "mate",
+    "intro": "Careful. If the player to move has no legal move but is not in check, it is a draw called stalemate. Here several moves give checkmate, but one move is a stalemate. Find checkmate.",
+    "hint": "Give check with the queen. Do not leave the black king with no moves while it is not in check.",
+    "success": "Checkmate, and not a draw. Always check whether the enemy king is in check before you take away its last move."
+  },
+
+  {
+    "id": "castle-kingside", "stage": "3. Special moves", "title": "Castle kingside",
+    "fen": "4k3/8/8/8/8/8/8/4K2R w K - 0 1",
+    "goal": "castle",
+    "intro": "Castling moves your king to safety and brings your rook into play. Drag the king two squares toward the rook.",
+    "hint": "Drag the king from e 1 to g 1. The rook jumps over automatically.",
+    "success": "Castled. You can only castle if neither piece has moved and no square in between is attacked."
+  },
+  {
+    "id": "castle-queenside", "stage": "3. Special moves", "title": "Castle queenside",
+    "fen": "4k3/8/8/8/8/8/8/R3K3 w Q - 0 1",
+    "goal": "castle",
+    "intro": "You can also castle toward the other rook. Drag the king two squares to the left.",
+    "hint": "Drag the king from e 1 to c 1.",
+    "success": "Queenside castling. The king moves two squares and the rook lands beside him."
+  },
+  {
+    "id": "en-passant", "stage": "3. Special moves", "title": "En passant",
+    "fen": "4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1",
+    "goal": "move", "targets": ["e5d6"],
+    "intro": "Black just pushed a pawn two squares, right past your pawn. For one move only, you may capture it as if it had moved one square. Capture en passant.",
+    "hint": "Drag your pawn from e 5 diagonally to d 6, the square the black pawn skipped.",
+    "success": "En passant. It is French for in passing, and it is only available immediately."
+  },
+  {
+    "id": "promotion", "stage": "3. Special moves", "title": "Promotion",
+    "fen": "4k3/P7/8/8/8/8/8/4K3 w - - 0 1",
+    "goal": "promote",
+    "intro": "A pawn that reaches the far row becomes a stronger piece, usually a queen. Push your pawn to the last row.",
+    "hint": "Move the pawn from a 7 to a 8.",
+    "success": "Promoted to a queen. Pawns become more valuable the closer they get."
+  },
+
+  {
+    "id": "win-queen", "stage": "4. Basic tactics", "title": "Win an undefended queen",
+    "fen": "4k3/8/8/3q4/8/8/8/3RK3 w - - 0 1",
+    "goal": "move", "targets": ["d1d5"],
+    "intro": "Black left the queen with no protection. Can you win it?",
+    "hint": "Your rook looks straight up the d column. What is sitting there?",
+    "success": "Queen won. Before every move, ask what is attacked and what is protected."
+  },
+  {
+    "id": "knight-fork", "stage": "4. Basic tactics", "title": "Knight fork",
+    "fen": "r3k3/8/8/3N4/8/8/8/4K3 w - - 0 1",
+    "goal": "move", "targets": ["d5c7"],
+    "intro": "A fork is one piece attacking two at once. Your knight can attack the king and the rook together.",
+    "hint": "Which square attacks both the king on e 8 and the rook on a 8?",
+    "success": "Fork. Black must save the king, so you win the rook."
+  },
+  {
+    "id": "pin", "stage": "4. Basic tactics", "title": "The pin",
+    "fen": "4k3/3n4/8/8/8/8/8/4KB2 w - - 0 1",
+    "goal": "move", "targets": ["f1b5"],
+    "intro": "A pin freezes a piece because moving it would expose something more valuable behind it. Pin the black knight to its king.",
+    "hint": "Put the bishop on the diagonal that runs through the knight to the king.",
+    "success": "Pinned. The knight cannot legally move, because that would leave the king in check."
+  },
+  {
+    "id": "skewer", "stage": "4. Basic tactics", "title": "The skewer",
+    "fen": "8/8/8/8/4k2q/8/8/RK6 w - - 0 1",
+    "goal": "move", "targets": ["a1a4"],
+    "intro": "A skewer attacks a valuable piece that must move, exposing a piece behind it. Give check so you win the queen next.",
+    "hint": "Move the rook to the same row as the king. The queen stands behind the king.",
+    "success": "Skewer. The king must step away, then your rook takes the queen."
+  },
+
+  {
+    "id": "open-center", "stage": "5. Opening basics", "title": "Control the center",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "goal": "move", "targets": ["e2e4", "d2d4"],
+    "intro": "The four center squares are e 4, d 4, e 5 and d 5. Pieces there control more of the board. Start by moving a center pawn two squares.",
+    "hint": "Push the e pawn or the d pawn two squares.",
+    "success": "Good start. Occupying the center gives your pieces more room."
+  },
+  {
+    "id": "develop-knight", "stage": "5. Opening basics", "title": "Develop your knights",
+    "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+    "goal": "move", "targets": ["g1f3", "b1c3"],
+    "intro": "Bring your pieces into the game early. Knights usually come out before bishops. Develop a knight toward the center.",
+    "hint": "Try the knight from g 1 to f 3, or from b 1 to c 3.",
+    "success": "Developed. Move each piece once in the opening and avoid moving the same one repeatedly."
+  },
+  {
+    "id": "castle-early", "stage": "5. Opening basics", "title": "Castle early",
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "goal": "castle",
+    "intro": "Your knight and bishop are out, and the squares between your king and rook are empty. Now tuck the king away. Castle.",
+    "hint": "Drag the king from e 1 to g 1.",
+    "success": "Castled. Safe king, active rook. That is a healthy opening."
+  },
+  {
+    "id": "opening-rules", "stage": "5. Opening basics", "title": "Opening principles",
+    "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+    "goal": "info",
+    "intro": "Three ideas guide every opening. First, control the center with pawns. Second, develop your knights and bishops quickly. Third, castle early to protect your king. Avoid moving the queen out too soon, because it can be chased around."
+  }
+]
