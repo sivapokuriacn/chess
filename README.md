@@ -25,3 +25,4 @@ Requires Stockfish (`brew install stockfish`) and Node 22.
 - Plays White only; no accounts (progress is saved in the browser).
 - Rule-based notes ignore pins and long exchanges, so they can occasionally be wrong.
 - Educational project. Stockfish is GPL v3.
+# chess
