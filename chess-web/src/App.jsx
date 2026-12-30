@@ -4,6 +4,7 @@ import { Chessboard } from "react-chessboard";
 import Basics from "./Basics";
 import { answerLocally } from "./knowledge";
 
+const API_KEY = import.meta.env.VITE_API_KEY || "";
 const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
 const PROGRESS_KEY = "chessCoachDone";
 const SESSIONS_KEY = "chessCoachSessions";
@@ -99,7 +100,7 @@ function brief(text, n = 2) {
 async function postJSON(path, body) {
   const r = await fetch(`${API_URL}${path}`, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", ...(API_KEY && { "X-API-Key": API_KEY }) },
     body: JSON.stringify(body),
   });
   return { ok: r.ok, data: await r.json() };

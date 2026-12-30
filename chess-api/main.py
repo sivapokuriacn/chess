@@ -1,3 +1,4 @@
+import hmac
 import json
 import os
 import shutil
@@ -163,13 +164,33 @@ async def rate_limit(request: Request, call_next):
     return await call_next(request)
 
 
-# Added after the rate limiter so CORS headers are also sent on 429 responses.
 # On the server, set ALLOWED_ORIGINS to your website address (comma separated).
 EXTRA_ORIGINS = [o.strip().rstrip("/") for o in os.getenv("ALLOWED_ORIGINS", "").split(",") if o.strip()]
+ALLOWED = ["http://localhost:5173", "http://127.0.0.1:5173",
+           "http://localhost:8081", "http://127.0.0.1:8081"] + EXTRA_ORIGINS
+
+# Shared key the website sends as X-API-Key. If unset (local dev), the key check is skipped.
+# Note: the key ships in the website's JS, so it deters casual use, not a determined attacker.
+API_KEY = os.getenv("API_KEY", "")
+
+
+@app.middleware("http")
+async def require_site(request: Request, call_next):
+    # Let CORS preflight and the health check (Cloud Run probes) through.
+    if request.method == "OPTIONS" or request.url.path == "/health":
+        return await call_next(request)
+    origin = request.headers.get("origin", "").rstrip("/")
+    if origin not in ALLOWED:
+        return JSONResponse({"detail": "Forbidden."}, status_code=403)
+    if API_KEY and not hmac.compare_digest(request.headers.get("x-api-key", ""), API_KEY):
+        return JSONResponse({"detail": "Forbidden."}, status_code=403)
+    return await call_next(request)
+
+
+# Added last (outermost) so CORS headers are also sent on 403 and 429 responses.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173",
-                   "http://localhost:8081", "http://127.0.0.1:8081"] + EXTRA_ORIGINS,
+    allow_origins=ALLOWED,
     allow_methods=["POST", "GET"],
     allow_headers=["*"],
 )

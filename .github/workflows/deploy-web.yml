@@ -35,6 +35,8 @@ jobs:
         env:
           # Set in GitHub: Settings > Secrets and variables > Actions > Variables
           VITE_API_URL: ${{ vars.VITE_API_URL }}
+          # Must match API_KEY on Cloud Run (Settings > Secrets and variables > Actions > Variables)
+          VITE_API_KEY: ${{ vars.VITE_API_KEY }}
           # The site lives at https://<user>.github.io/<repo>/
           VITE_BASE: /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v3
